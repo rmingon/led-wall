@@ -74,3 +74,5 @@ Release/
 
 # Log files
 *.log
+# Enclosure generator script
+enclosure/enclosure.py
