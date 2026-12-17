@@ -4,6 +4,13 @@ A modular **5×5 WS2812B LED tile** driven by a **CH32V003** slave MCU.
 Tiles share a simple **8-bit parallel bus + CLK + EN** so a Raspberry Pi (or any MCU) can address many tiles and push pixel data quickly.
 
 ![3d](./media/wall_top_3d.png)
+
+## Demo
+
+[![LED-Wall demo](https://img.youtube.com/vi/iZRj0Skl9Yk/hqdefault.jpg)](https://www.youtube.com/shorts/iZRj0Skl9Yk)
+
+▶️ [Watch the video on YouTube](https://www.youtube.com/shorts/iZRj0Skl9Yk)
+
 ---
 
 ## Highlights
@@ -15,6 +22,18 @@ Tiles share a simple **8-bit parallel bus + CLK + EN** so a Raspberry Pi (or any
 - **Connectors on four edges** for tiling/rotation; pass-through for power & bus
 - **Status LED** on a GPIO for quick diagnostics
 - Designed with **KiCad 9.0.3**
+
+---
+
+## Enclosure
+
+3D-printable enclosure (back frame + front light grid) that stays inside the 100 × 100 mm board outline, so tiles butt edge to edge and lock together with dovetail tongues and M3 screws. STL and STEP files, print settings and assembly steps are in [`enclosure/README.md`](./enclosure/README.md).
+
+| Exploded view                                        | 2×2 wall                                     |
+| :--------------------------------------------------: | :------------------------------------------: |
+| ![Exploded view](./enclosure/preview_exploded.png)   | ![2×2 wall](./enclosure/preview_wall.png)    |
+
+![Back view of a 2×2 wall](./enclosure/preview_back.png)
 
 ---
 
@@ -31,6 +50,7 @@ Tiles share a simple **8-bit parallel bus + CLK + EN** so a Raspberry Pi (or any
   wall_bottom_3d.jpeg
   wall_pcb.png
   wall_schematic.png
+/enclosure/       # 3D-printable frame + grid (STL, STEP, CadQuery source)
 /firmware/        # (placeholder) CH32V003 code
 /tools/           # (placeholder) host examples (Raspberry Pi)
 README.md
